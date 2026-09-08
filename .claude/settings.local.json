@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__idea__read_file",
+      "mcp__idea__list_directory_tree",
+      "Bash(ls /home/john/Code/Java/Microservices/EazyBytes/Section2/ && echo \"---conf---\" && ls -R /home/john/Code/Java/Microservices/EazyBytes/Section2/cards/src/main/java/com/eazybytes/cards/conf/)",
+      "mcp__idea__build_project",
+      "mcp__idea__lint_files"
+    ]
+  }
+}
