@@ -1,8 +1,6 @@
 package com.eazybytes.cards.controllers;
 
-import com.eazybytes.cards.dto.CardRequest;
-import com.eazybytes.cards.dto.CardResponse;
-import com.eazybytes.cards.dto.GenericResponse;
+import com.eazybytes.cards.dto.*;
 import com.eazybytes.cards.service.CardService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.headers.Header;
@@ -35,6 +33,11 @@ import java.net.URI;
 public class CardController {
 
     private final CardService cardService;
+
+    private final BuildInfo buildInfo;
+
+    private final ContactInfo contactInfo;
+
 
     @Operation(
             summary = "Create Card REST API",
@@ -182,5 +185,17 @@ public class CardController {
         cardService.deleteCard(phoneNumber);
         return new GenericResponse("200", "Card deleted successfully");
     }
+
+
+    @GetMapping("/contact-info")
+    public ContactInfo getContactInfo() {
+        return contactInfo;
+    }
+
+    @GetMapping("/build-info")
+    public BuildInfo getBuildInfo() {
+        return buildInfo;
+    }
+
 
 }
