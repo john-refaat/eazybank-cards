@@ -22,14 +22,9 @@ spring:
     properties:
       hibernate:
         format_sql: true
+  config:
+    import: optional:configserver:http://localhost:8071
 
 build:
-  version: 3.0.0
+  version: 3.0.2
 
-cards:
-  message: "Welcome to Eazy Bank Cards Dev API"
-  contactDetails:
-    name: "John Doe"
-    email: "john.doe@eazybank.com"
-  onCallSupport:
-    - "+1 123 456 7890"
